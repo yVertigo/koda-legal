@@ -20,6 +20,8 @@ Você pode usar o Koda **sem criar conta** (modo offline), apenas com funcionali
 - **Progresso de aprendizado** — etapas concluídas, pontos de experiência (XP), sequência diária, percentual de acertos por lição.
 - **Plano de assinatura ativo** — qual plano você possui (Básico, Pro ou Máx) e datas relacionadas.
 
+> **Como funciona o sync:** se você usar o Koda em modo offline (sem login), todo o seu progresso fica armazenado APENAS no seu aparelho. Ao fazer login posteriormente, esse progresso local é enviado para a nossa nuvem (Supabase) e mesclado com qualquer progresso que já exista vinculado à sua conta (de outro dispositivo, por exemplo). A regra de mesclagem é conservadora — sempre vencem os maiores valores e a união dos conjuntos, para que nada seja perdido.
+
 ### 1.3 Dados que ficam APENAS no seu aparelho
 - **Foto de perfil** — se você escolher uma foto pelo app, ela é armazenada **somente no cache do seu dispositivo**. Não enviamos sua foto para nossos servidores.
 - **Anotações pessoais por lição** — texto que você escreve no recurso "Minhas anotações" fica armazenado localmente.
