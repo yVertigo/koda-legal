@@ -2,7 +2,7 @@
 
 **Última atualização:** 09 de maio de 2026
 
-Esta política descreve como o aplicativo **Koda** (desenvolvido por Aprenda Programar) coleta, usa e protege seus dados.
+Esta política descreve como o aplicativo **Koda**, desenvolvido por Douglas Oliveira, coleta, usa e protege seus dados.
 
 Ao usar o Koda, você concorda com esta política.
 
