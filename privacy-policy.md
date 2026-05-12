@@ -1,6 +1,6 @@
 # Política de Privacidade — Koda
 
-**Última atualização:** 09 de maio de 2026
+**Última atualização:** 12 de maio de 2026
 
 Esta política descreve como o aplicativo **Koda**, desenvolvido por Douglas Oliveira, coleta, usa e protege seus dados.
 
@@ -30,7 +30,15 @@ Você pode usar o Koda **sem criar conta** (modo offline), apenas com funcionali
 ### 1.4 Dados de pagamento
 Quando você assina um plano pago, o pagamento é processado pelo **Google Play Billing**. **Não recebemos nem armazenamos** dados de cartão de crédito ou meios de pagamento. Apenas recebemos do Google a confirmação de que sua assinatura está ativa.
 
-### 1.5 Permissões solicitadas pelo app
+### 1.5 Dados de diagnóstico e uso anônimo (Firebase)
+Para entender como o app é usado e identificar falhas, o Koda integra o **Firebase Analytics** e o **Firebase Crashlytics** (serviços do Google):
+- **Eventos de uso anônimos** — quais telas você abriu, quais lições concluiu, sua pontuação por lição, qual idioma escolheu, se viu a tela de planos pagos. Esses eventos não incluem seu nome, e-mail ou foto.
+- **Identificador anônimo do dispositivo** — o Firebase gera um ID interno (Firebase Installation ID) por instalação, usado apenas para agregação estatística.
+- **Logs de falha (crashes)** — se o app travar, enviamos automaticamente o stack trace, versão do app, modelo do aparelho, versão do Android e quanto de memória estava disponível, para que possamos corrigir o problema.
+
+Esses dados são processados pelo Google em servidores próprios, conforme a [Política de Privacidade do Google](https://policies.google.com/privacy). Não vinculamos eles à sua conta de e-mail.
+
+### 1.6 Permissões solicitadas pelo app
 - **Câmera** — apenas para você tirar foto de perfil. A imagem fica no seu dispositivo (item 1.3).
 - **Internet / estado da rede** — para sincronizar seu progresso e validar sua assinatura.
 - **Cobrança (Google Play Billing)** — para gerenciar assinaturas pagas.
@@ -52,9 +60,9 @@ Quando você assina um plano pago, o pagamento é processado pelo **Google Play 
 
 ## 3. Onde seus dados ficam armazenados
 
-Os dados que você sincroniza com nossa nuvem ficam hospedados em servidores do **Supabase** (nosso provedor de banco de dados), com criptografia em trânsito (HTTPS/TLS).
-
-Os dados de pagamento são gerenciados pelo Google Play e nunca passam por nossos servidores.
+- **Dados de conta e progresso** — hospedados em servidores do **Supabase** (nosso provedor de banco de dados), com criptografia em trânsito (HTTPS/TLS).
+- **Dados de diagnóstico e eventos anônimos** — hospedados em servidores do **Google (Firebase)**, conforme a política do Google.
+- **Dados de pagamento** — gerenciados pelo **Google Play** e nunca passam por nossos servidores.
 
 ---
 
@@ -62,6 +70,7 @@ Os dados de pagamento são gerenciados pelo Google Play e nunca passam por nosso
 
 Não compartilhamos seus dados pessoais com terceiros, exceto:
 - **Supabase** — para hospedagem do banco de dados (processador de dados em nosso nome).
+- **Google (Firebase Analytics e Crashlytics)** — para análise de uso anônima e diagnóstico de falhas (item 1.5).
 - **Google (Play Billing)** — para processar assinaturas, conforme política do Google Play.
 - **Quando exigido por lei** — em resposta a determinação judicial válida.
 
